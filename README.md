@@ -1,7 +1,7 @@
 # Lab - Informe Forense Digital
 
 ## Objetivos
-- Recopilar información del sistema después de que se haya producido un incidente.
+- [Recopilar información del sistema después de que se haya producido un incidente.](terminal.md)
 - Ver registros de posibles intrusiones.
 
 ## Trasfondo/Situación
