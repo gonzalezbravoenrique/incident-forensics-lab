@@ -2,7 +2,7 @@
 
 ## Objetivos
 - [Recopilar información del sistema después de que se haya producido un incidente.](terminal.md)
-- Ver registros de posibles intrusiones.
+- [Ver registros de posibles intrusiones.](logs.md)
 
 ## Trasfondo/Situación
 Cuando ocurre un incidente en la organización, la persona responsable debe saber cómo responder. 
