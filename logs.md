@@ -1,9 +1,9 @@
 # Analizar diferentes archivos de registro y conocer su importancia.
-Además de capturar la información almacenada en la RAM como hicimos en [terminal.md](terminal.md), el sistema también mantiene una variedad de registros que debe revisarse después de un incidente.  
-Estos archivos de registro también pueden agregarse al [archivo report.txt](report.txt) o almacenarse por separado.   
-- auth.log → registra información de autorización del sistema
-- btmp.log → registra intentos fallidos de inicio de sesión
-- wtmp.log → registra quién ha iniciado sesión actualmente en el sistema
+La [sesión de terminal](terminal.md) recoge el estado del sistema en ejecución. Los registros conservan actividad anterior y ayudan a reconstruir lo ocurrido.  
+Estos archivos de registro también pueden agregarse al [informe de la práctica](report-file.md) o almacenarse por separado.   
+- `auth.log` recoge mensajes de autenticación y autorización.
+- `btmp` conserva intentos fallidos de inicio de sesión registrados.
+- `wtmp` conserva el historial de inicios y cierres de sesión. Para consultar las sesiones actuales se puede usar `who`.
 
 ## auth.log
 ```bash
@@ -41,15 +41,19 @@ May  8 13:14:12 labvm su: (to root) root on pts/1
 May  8 13:14:12 labvm su: pam_unix(su:session): session opened for user root(uid=0) by analyst(uid=0)
 END
 ```
-## btmp.log
-En el ejemplo siguiente no se muestra ningún registro pues no ha habido intentos fallidos de inicio de sesión.
+<a name="btmplog"></a>
+
+## /var/log/btmp
+En la salida siguiente no aparecen intentos fallidos registrados en `btmp`.
 ```bash
 [root@secOps analyst]# last -f /var/log/btmp
 
 btmp begins Fri May  8 12:49:13 2026
 [root@secOps analyst]# 
 ```
-## wtmp.log
+<a name="wtmplog"></a>
+
+## /var/log/wtmp
 
 ```bash
 
